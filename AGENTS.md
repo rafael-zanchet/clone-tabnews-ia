@@ -1,0 +1,24 @@
+# Instrucoes para agentes
+
+## Tecnologias
+
+- Usar Next.js com App Router e JavaScript.
+- Usar CSS global, sem frameworks CSS ou bibliotecas de componentes.
+- Usar componentes de servidor por padrao.
+- Adicionar dependencias somente quando forem realmente necessarias.
+
+## Padroes
+
+- Manter o projeto pequeno e direto.
+- Evitar configuracoes, arquivos e abstracoes sem necessidade real.
+- Preservar centralizacao horizontal e vertical do conteudo.
+- Manter o layout responsivo.
+- Usar metadados consistentes no layout raiz.
+
+## Validacao
+
+Antes de concluir uma alteracao:
+
+- Executar o script de build definido pelo projeto.
+- Verificar erros de compilacao e lint, quando existirem.
+- Inspecionar o estado do Git e nao incluir builds, dependencias ou arquivos locais.
