@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import Confetti from "./confetti";
 
 async function getPublishedContentTotal() {
@@ -18,9 +19,19 @@ async function getPublishedContentTotal() {
   }
 }
 
-export default async function Home() {
+async function PublishedContentTotal() {
   const contentTotal = await getPublishedContentTotal();
 
+  return (
+    <strong>
+      {contentTotal === null
+        ? "Indisponível"
+        : contentTotal.toLocaleString("pt-BR")}
+    </strong>
+  );
+}
+
+export default function Home() {
   return (
     <main>
       <Confetti />
@@ -33,11 +44,9 @@ export default async function Home() {
         </p>
         <p className="content-total" aria-live="polite">
           <span>Total de conteúdos publicados no TabNews</span>
-          <strong>
-            {contentTotal === null
-              ? "Indisponível"
-              : contentTotal.toLocaleString("pt-BR")}
-          </strong>
+          <Suspense fallback={<strong>Consultando...</strong>}>
+            <PublishedContentTotal />
+          </Suspense>
         </p>
         <a
           className="official-link"
