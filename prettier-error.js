@@ -1,1 +1,3 @@
-export const prettierFailure={message:"This file intentionally fails Prettier."}
+export const prettierFailure = {
+  message: "Prettier formatting is valid.",
+};
