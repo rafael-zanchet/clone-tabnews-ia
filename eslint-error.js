@@ -1,2 +1,3 @@
-/* eslint no-undef: "error" */
-notDefinedIdentifier;
+const definedIdentifier = "ESLint is passing.";
+
+console.log(definedIdentifier);
