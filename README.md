@@ -29,4 +29,5 @@ Acesse `http://localhost:3000` no navegador.
 
 - `npm run dev`: inicia o servidor de desenvolvimento
 - `npm run build`: gera a versao de producao
+- `npm test`: gera o build, testa a home e uma rota inexistente no servidor de producao e encerra o servidor
 - `npm start`: inicia o servidor de producao

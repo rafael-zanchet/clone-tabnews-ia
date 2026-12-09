@@ -37,7 +37,7 @@ export default function Home() {
       <Confetti />
       <section className="construction" aria-labelledby="page-title">
         <p className="eyebrow">Projeto em construção</p>
-        <h1 id="page-title">Em construção</h1>
+        <h1 id="page-title">Home quebrada de propósito</h1>
         <p className="message">
           Estamos fazendo um Clone do TabNews, somente com IA, para pessoal que
           precisam consumir contéudos com valor.

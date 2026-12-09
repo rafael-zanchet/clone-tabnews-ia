@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
+    "test": "node scripts/test-production.mjs",
     "start": "next start",
     "lint": "eslint .",
     "format": "prettier --write .",
@@ -22,7 +23,8 @@
     "eslint-config-next": "^16.2.12",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
-    "prettier": "3.10.2"
+    "prettier": "3.10.2",
+    "vitest": "^5.1.2"
   },
   "lint-staged": {
     "**/*.{js,jsx,mjs,cjs}": [
