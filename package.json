@@ -13,7 +13,9 @@
     "prepare": "husky"
   },
   "dependencies": {
+    "@next/env": "^16.2.12",
     "next": "16.2.12",
+    "pg": "^8.23.1",
     "react": "^19.0.0",
     "react-confetti": "^6.4.0",
     "react-dom": "^19.0.0"
@@ -21,6 +23,7 @@
   "devDependencies": {
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.2.12",
+    "eslint-plugin-vitest": "^0.5.4",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
     "prettier": "3.10.2",
