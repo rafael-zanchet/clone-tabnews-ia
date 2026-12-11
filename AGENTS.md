@@ -21,4 +21,6 @@ Antes de concluir uma alteracao:
 
 - Executar o script de build definido pelo projeto.
 - Verificar erros de compilacao e lint, quando existirem.
+- Toda rota deve ter um teste E2E contra o servidor real; rotas que usam o banco
+  devem testar a integracao com o PostgreSQL real, sem mocks.
 - Inspecionar o estado do Git e nao incluir builds, dependencias ou arquivos locais.

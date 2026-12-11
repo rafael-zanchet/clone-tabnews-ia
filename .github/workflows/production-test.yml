@@ -9,6 +9,26 @@ permissions:
 jobs:
   production-test:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:19.0
+        env:
+          POSTGRES_DB: rafael_site
+          POSTGRES_USER: rafael
+          POSTGRES_PASSWORD: github-actions-local-password
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U rafael -d rafael_site"
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 5
+    env:
+      POSTGRES_DB: rafael_site
+      POSTGRES_HOST: 127.0.0.1
+      POSTGRES_PORT: 5432
+      POSTGRES_USER: rafael
+      POSTGRES_PASSWORD: github-actions-local-password
     steps:
       - name: Check out repository
         uses: actions/checkout@v7.0.1
