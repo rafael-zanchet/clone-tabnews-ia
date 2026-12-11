@@ -20,7 +20,7 @@ export async function GET() {
     return Response.json({
       currentDateTime: new Date().toISOString(),
       database: {
-        version: "18.0",
+        version: database.version,
         maxConnections: database.maxConnections,
         openConnections: database.openConnections,
       },

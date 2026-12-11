@@ -67,8 +67,4 @@ describe("production server", () => {
       body.database.maxConnections,
     );
   });
-
-  it("makes an additional status request without assertions", async () => {
-    await fetch(`${baseUrl}/api/v1/status`);
-  });
 });
