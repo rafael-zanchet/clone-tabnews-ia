@@ -46,6 +46,9 @@ banco sem apagar os dados, execute `docker compose down`.
 A rota `GET /api/v1/status` retorna a data/hora atual e informacoes do banco.
 Os testes E2E usam o servidor de producao e o PostgreSQL real; inicie o banco
 com `docker compose up -d` antes de executar `npm test`.
+Em deployments Preview da Vercel, `DATABASE_URL` tem prioridade sobre as
+variaveis `POSTGRES_*` e a conexao usa SSL. Sem `DATABASE_URL`, sao usadas as
+credenciais locais acima.
 
 ## Scripts
 
