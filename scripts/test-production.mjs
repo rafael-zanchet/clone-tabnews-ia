@@ -3,11 +3,14 @@ import { createServer, connect } from "node:net";
 import { setTimeout as delay } from "node:timers/promises";
 import { resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import nextEnv from "@next/env";
 
 const projectRoot = fileURLToPath(new URL("../", import.meta.url));
 const nextCli = resolve(projectRoot, "node_modules/next/dist/bin/next");
 const vitestCli = resolve(projectRoot, "node_modules/vitest/vitest.mjs");
 const npmCommand = process.platform === "win32" ? "npm.cmd" : "npm";
+
+nextEnv.loadEnvConfig(projectRoot, true);
 
 function run(command, args, options = {}) {
   return new Promise((resolvePromise, reject) => {
