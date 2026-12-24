@@ -29,6 +29,6 @@ Antes de concluir uma alteracao:
 - Verificar erros de compilacao e lint, quando existirem.
 - Toda rota deve ter um teste E2E contra o servidor real; rotas que usam o banco
   devem testar a integracao com o PostgreSQL real, sem mocks.
-- Os testes devem usar dependencias reais. Nao use `vi.mock`, `vi.doMock` nem
-  importe mocks manualmente de diretorios `__mocks__`.
+- Os testes devem usar dependencias reais, sem mocks nem spies. Nao use os
+  metodos de mock/spy do `vi` nem importe mocks de diretorios `__mocks__`.
 - Inspecionar o estado do Git e nao incluir builds, dependencias ou arquivos locais.

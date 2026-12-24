@@ -25,6 +25,36 @@ const eslintConfig = defineConfig([
           property: "doMock",
           message: "Tests must use real dependencies instead of mocks.",
         },
+        {
+          object: "vi",
+          property: "unmock",
+          message: "Tests must use real dependencies instead of mocks.",
+        },
+        {
+          object: "vi",
+          property: "doUnmock",
+          message: "Tests must use real dependencies instead of mocks.",
+        },
+        {
+          object: "vi",
+          property: "importMock",
+          message: "Tests must use real dependencies instead of mocks.",
+        },
+        {
+          object: "vi",
+          property: "mockObject",
+          message: "Tests must use real dependencies instead of mocks.",
+        },
+        {
+          object: "vi",
+          property: "fn",
+          message: "Tests must use real dependencies instead of mocks.",
+        },
+        {
+          object: "vi",
+          property: "spyOn",
+          message: "Tests must use real dependencies instead of mocks.",
+        },
       ],
       "vitest/no-mocks-import": "error",
     },
