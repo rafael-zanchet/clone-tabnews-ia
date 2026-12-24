@@ -15,6 +15,12 @@
 - Manter o layout responsivo.
 - Usar metadados consistentes no layout raiz.
 
+## GitHub Flow
+
+- Antes de iniciar uma tarefa, atualize a `main` local com `git switch main` e `git pull --ff-only origin main`.
+- Crie uma branch de trabalho a partir da `main` atualizada e envie as alteracoes por um pull request para `main`.
+- Depois que o pull request for mesclado, apague a branch local e a remota.
+
 ## Validacao
 
 Antes de concluir uma alteracao:
